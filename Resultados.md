@@ -2,7 +2,7 @@ En la siguientes capturas se aprecia los resultados obtenidos para las tres imag
 # Imagen 1
 ![pai0](https://user-images.githubusercontent.com/48254222/134832060-f0f3d576-4743-4cd5-a852-7aaf4f87de7c.jpeg)
 # Escala de grises
-![pai0gray](https://user-images.g
+![tig0gray](https://user-images.githubusercontent.com/48254222/134832267-d3b63266-fd30-4a96-9d8f-2f372b1c541a.png)
 ![int1](https://user-images.githubusercontent.com/48254222/132058475-48e1e815-ec54-4be0-a1f3-280f492adfac.PNG)
 ![h4_tig](https://user-images.githubusercontent.com/48254222/134831965-6b8378c5-351b-4ca6-8875-a0838c0a2a31.PNG)
 ![h3_tig](https://user-images.githubusercontent.com/48254222/134831966-0831a5d8-6b44-4fdc-813d-aac3eb8588b7.PNG)
