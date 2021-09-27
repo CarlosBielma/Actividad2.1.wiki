@@ -12,7 +12,7 @@ int main()
     image = fopen("pai0.bmp","rb");              //Imagen original a transformar
     outputImage = fopen("pai0gray.bmp","wb");    //Imagen transformada en escala de grises
 ```
-Ahora se declaran las variables y los arreglos que guardaran los tonos de la imagen por cada pixel para luego generar el histograma
+Ahora se declaran las variables y los arreglos que guardarán los tonos de la imagen por cada píxel para luego generar el histograma
 ```
     long ancho;
     long alto;
