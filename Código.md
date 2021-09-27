@@ -5,6 +5,7 @@ Se incluyen las librerías a usarse
 #include <stdlib.h>
 ```
 En el main lo primero que se hace es crear los apuntadores para el manejo de los archivos que se van a usar
+```
 int main()
 {
     FILE *image, *outputImage, *lecturas;
