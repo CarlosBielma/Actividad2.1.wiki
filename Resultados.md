@@ -1,8 +1,9 @@
-En la siguientes capturas se aprecia los resultados obtenidos para las tres imagenes de prueba, se observa la imagen original, la imagen en escala de grises, el histograma para cada color rgb y el histograma de las tonalidades de la escala de grises.
+En la siguientes capturas se aprecia los resultados obtenidos para las tres imagenes de prueba, se observa la imagen original, la imagen en escala de grises, las dimensiones de la imagen, el histograma para cada color rgb y el histograma de las tonalidades de la escala de grises.
 # Imagen 1
 ![pai0](https://user-images.githubusercontent.com/48254222/134832060-f0f3d576-4743-4cd5-a852-7aaf4f87de7c.jpeg)
 # Escala de grises
 ![pai0gray](https://user-images.githubusercontent.com/48254222/134832312-9a8cff11-bd70-406a-bf73-8127f1462417.png)
+# Dimensiones de la imagen
 # Histograma del color rojo
 ![h1_pai](https://user-images.githubusercontent.com/48254222/134831980-f294e6de-6600-4a9f-b26b-97324760d57c.PNG)
 # Histograma del color azul
@@ -15,6 +16,7 @@ En la siguientes capturas se aprecia los resultados obtenidos para las tres imag
 ![per0](https://user-images.githubusercontent.com/48254222/134832061-587d3fd1-0785-4d6c-8a02-e2f494f52484.jpeg)
 # Escala de grises
 ![per0gray](https://user-images.githubusercontent.com/48254222/134832046-ebe41df0-80cd-4d11-afff-cadbccf2af3e.png)
+# Dimensiones de la imagen
 # Histograma del color rojo
 ![h1_per](https://user-images.githubusercontent.com/48254222/134831975-7ba0a9af-3aa7-4821-a69f-ad72d10fe075.PNG)
 # Histograma del color azul
@@ -27,6 +29,7 @@ En la siguientes capturas se aprecia los resultados obtenidos para las tres imag
 ![tiger](https://user-images.githubusercontent.com/48254222/134832721-1cfc6cd8-711f-43d9-ba7a-3cff030ef294.png)
 # Escala de grises
 ![tig0gray](https://user-images.githubusercontent.com/48254222/134832267-d3b63266-fd30-4a96-9d8f-2f372b1c541a.png)
+# Dimensiones de la imagen
 # Histograma del color rojo
 ![h1_tig](https://user-images.githubusercontent.com/48254222/134831968-0e1a7f02-c454-4341-a9f4-78b7d4e5fb0d.PNG)
 # Histograma del color azul
