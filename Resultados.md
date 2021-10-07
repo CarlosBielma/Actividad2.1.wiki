@@ -1,4 +1,5 @@
-En la siguientes capturas se aprecia los resultados obtenidos para las cuatro imágenes de prueba, se observa la imagen original, la imagen en escala de grises, la imagen con el efecto blurring con una ventana de 15x15, 27x27 y 65x65.
+En la siguientes capturas se aprecia los resultados obtenidos para las tres imagenes de prueba, se observa la imagen original, la imagen en escala de grises, las dimensiones de la imagen, el histograma para cada color rgb y el histograma de las tonalidades de la escala de grises.
+# Ejemplo del archivo generado para hacer el histograma de cada imagen de rgb y escala de grises
 
 # Ejemplo del archivo generado para hacer el histograma de cada imagen de rgb y escala de grises
 ![archivo](https://user-images.githubusercontent.com/48254222/134995570-a86f0600-ae38-4dc7-9265-f5a0b7478558.PNG)
